@@ -74,6 +74,10 @@ app.get("/filmes/genero/:genero",(req,res) =>{
     }
 })
 // Execução da API:
-app.listen(port, ()=>{
-    console.log("API rodando na porta " + port)
-})
+if (require.main === module) {
+    app.listen(port, ()=>{
+        console.log("API rodando na porta " + port)
+    })
+}
+
+module.exports = app
