@@ -7,33 +7,37 @@ export const dbUtfpr = {
       salariosAtuais: [
         {
           cargo: "Biólogo",
+          salario: 4000,
+          referencia: "média aproximada 2023"
+        },
+        {
+          cargo: "Biólogo",
+          salario: 4150,
+          referencia: "média aproximada 2024"
+        },
+        {
+          cargo: "Biólogo",
           salario: 4300,
-          referencia: "média aproximada"
+          referencia: "média aproximada 2025"
         }
       ],
       cotas: [
         {
           ano: 2023,
-          turno: "tarde e noite",
-          salarioMedio: 4000,
           tipoCota: [
-            { tipo: "Universal", vagas: 31, candidatos: 72, candidatosPorVaga: 2.32, notaMinima: 340.15 }
+            { tipo: "Universal", vagas: 31, candidatos: 72, notaMinima: 340.15 }
           ]
         },
         {
           ano: 2024,
-          turno: "tarde e noite",
-          salarioMedio: 4150,
           tipoCota: [
-            { tipo: "Universal", vagas: 44, candidatos: 61, candidatosPorVaga: 1.39, notaMinima: 218.94 }
+            { tipo: "Universal", vagas: 44, candidatos: 61, notaMinima: 218.94 }
           ]
         },
         {
           ano: 2025,
-          turno: "tarde e noite",
-          salarioMedio: 4300,
           tipoCota: [
-            { tipo: "Universal", vagas: 31, candidatos: 66, candidatosPorVaga: 2.13, notaMinima: 299.242 }
+            { tipo: "Universal", vagas: 31, candidatos: 66, notaMinima: 299.242 }
           ]
         }
       ],
@@ -46,33 +50,37 @@ export const dbUtfpr = {
       salariosAtuais: [
         {
           cargo: "Engenheiro de Produção",
+          salario: 10700,
+          referencia: "média aproximada 2023"
+        },
+        {
+          cargo: "Engenheiro de Produção",
+          salario: 11000,
+          referencia: "média aproximada 2024"
+        },
+        {
+          cargo: "Engenheiro de Produção",
           salario: 11300,
-          referencia: "média aproximada"
+          referencia: "média aproximada 2025"
         }
       ],
       cotas: [
         {
           ano: 2023,
-          turno: "manhã e tarde",
-          salarioMedio: 10700,
           tipoCota: [
-            { tipo: "Universal", vagas: 31, candidatos: 83, candidatosPorVaga: 2.68, notaMinima: 301.96 }
+            { tipo: "Universal", vagas: 31, candidatos: 83, notaMinima: 301.96 }
           ]
         },
         {
           ano: 2024,
-          turno: "tarde e noite",
-          salarioMedio: 11000,
           tipoCota: [
-            { tipo: "Universal", vagas: 44, candidatos: 62, candidatosPorVaga: 1.41, notaMinima: 193.63 }
+            { tipo: "Universal", vagas: 44, candidatos: 62, notaMinima: 193.63 }
           ]
         },
         {
           ano: 2025,
-          turno: "tarde e noite",
-          salarioMedio: 11300,
           tipoCota: [
-            { tipo: "Universal", vagas: 31, candidatos: 80, candidatosPorVaga: 2.58, notaMinima: 291.176 }
+            { tipo: "Universal", vagas: 31, candidatos: 80, notaMinima: 291.176 }
           ]
         }
       ],
@@ -85,33 +93,37 @@ export const dbUtfpr = {
       salariosAtuais: [
         {
           cargo: "Analista e Desenvolvedor de Sistemas",
+          salario: 7600,
+          referencia: "média aproximada 2023"
+        },
+        {
+          cargo: "Analista e Desenvolvedor de Sistemas",
+          salario: 8000,
+          referencia: "média aproximada 2024"
+        },
+        {
+          cargo: "Analista e Desenvolvedor de Sistemas",
           salario: 8400,
-          referencia: "média aproximada"
+          referencia: "média aproximada 2025"
         }
       ],
       cotas: [
         {
           ano: 2023,
-          turno: "noite",
-          salarioMedio: 7600,
           tipoCota: [
-            { tipo: "Universal", vagas: 21, candidatos: 272, candidatosPorVaga: 12.95, notaMinima: 283.33 }
+            { tipo: "Universal", vagas: 21, candidatos: 272, notaMinima: 283.33 }
           ]
         },
         {
           ano: 2024,
-          turno: "tarde e noite",
-          salarioMedio: 8000,
           tipoCota: [
-            { tipo: "Universal", vagas: 30, candidatos: 185, candidatosPorVaga: 6.17, notaMinima: 264.22 }
+            { tipo: "Universal", vagas: 30, candidatos: 185, notaMinima: 264.22 }
           ]
         },
         {
           ano: 2025,
-          turno: "tarde e noite",
-          salarioMedio: 8400,
           tipoCota: [
-            { tipo: "Universal", vagas: 30, candidatos: 315, candidatosPorVaga: 10.5, notaMinima: 303.922 }
+            { tipo: "Universal", vagas: 30, candidatos: 315, notaMinima: 303.922 }
           ]
         }
       ],
@@ -124,33 +136,37 @@ export const dbUtfpr = {
       salariosAtuais: [
         {
           cargo: "Engenheiro Mecânico",
+          salario: 10900,
+          referencia: "média aproximada 2023"
+        },
+        {
+          cargo: "Engenheiro Mecânico",
+          salario: 11200,
+          referencia: "média aproximada 2024"
+        },
+        {
+          cargo: "Engenheiro Mecânico",
           salario: 11500,
-          referencia: "média aproximada"
+          referencia: "média aproximada 2025"
         }
       ],
       cotas: [
         {
           ano: 2023,
-          turno: "manhã e tarde",
-          salarioMedio: 10900,
           tipoCota: [
-            { tipo: "Universal", vagas: 31, candidatos: 113, candidatosPorVaga: 3.65, notaMinima: 231.37 }
+            { tipo: "Universal", vagas: 31, candidatos: 113, notaMinima: 231.37 }
           ]
         },
         {
           ano: 2024,
-          turno: "tarde e noite",
-          salarioMedio: 11200,
           tipoCota: [
-            { tipo: "Universal", vagas: 44, candidatos: 111, candidatosPorVaga: 2.52, notaMinima: 207.35 }
+            { tipo: "Universal", vagas: 44, candidatos: 111, notaMinima: 207.35 }
           ]
         },
         {
           ano: 2025,
-          turno: "tarde e noite",
-          salarioMedio: 11500,
           tipoCota: [
-            { tipo: "Universal", vagas: 44, candidatos: 171, candidatosPorVaga: 3.89, notaMinima: 264.706 }
+            { tipo: "Universal", vagas: 44, candidatos: 171, notaMinima: 264.706 }
           ]
         }
       ],
@@ -163,33 +179,37 @@ export const dbUtfpr = {
       salariosAtuais: [
         {
           cargo: "Tecnólogo em Automação Industrial",
+          salario: 6300,
+          referencia: "média aproximada 2023"
+        },
+        {
+          cargo: "Tecnólogo em Automação Industrial",
+          salario: 6700,
+          referencia: "média aproximada 2024"
+        },
+        {
+          cargo: "Tecnólogo em Automação Industrial",
           salario: 7000,
-          referencia: "média aproximada"
+          referencia: "média aproximada 2025"
         }
       ],
       cotas: [
         {
           ano: 2023,
-          turno: "noite",
-          salarioMedio: 6300,
           tipoCota: [
-            { tipo: "Universal", vagas: 21, candidatos: 84, candidatosPorVaga: 4.0, notaMinima: 189.22 }
+            { tipo: "Universal", vagas: 21, candidatos: 84, notaMinima: 189.22 }
           ]
         },
         {
           ano: 2024,
-          turno: "tarde e noite",
-          salarioMedio: 6700,
           tipoCota: [
-            { tipo: "Universal", vagas: 22, candidatos: 79, candidatosPorVaga: 3.59, notaMinima: 129.41 }
+            { tipo: "Universal", vagas: 22, candidatos: 79, notaMinima: 129.41 }
           ]
         },
         {
           ano: 2025,
-          turno: "tarde e noite",
-          salarioMedio: 7000,
           tipoCota: [
-            { tipo: "Universal", vagas: 22, candidatos: 106, candidatosPorVaga: 4.82, notaMinima: 252.941 }
+            { tipo: "Universal", vagas: 22, candidatos: 106, notaMinima: 252.941 }
           ]
         }
       ],
@@ -202,33 +222,37 @@ export const dbUtfpr = {
       salariosAtuais: [
         {
           cargo: "Cientista da Computação",
+          salario: 8200,
+          referencia: "média aproximada 2023"
+        },
+        {
+          cargo: "Cientista da Computação",
+          salario: 8600,
+          referencia: "média aproximada 2024"
+        },
+        {
+          cargo: "Cientista da Computação",
           salario: 9000,
-          referencia: "média aproximada"
+          referencia: "média aproximada 2025"
         }
       ],
       cotas: [
         {
           ano: 2023,
-          turno: "manhã e tarde",
-          salarioMedio: 8200,
           tipoCota: [
-            { tipo: "Universal", vagas: 31, candidatos: 269, candidatosPorVaga: 8.68, notaMinima: 237.25 }
+            { tipo: "Universal", vagas: 31, candidatos: 269, notaMinima: 237.25 }
           ]
         },
         {
           ano: 2024,
-          turno: "tarde e noite",
-          salarioMedio: 8600,
           tipoCota: [
-            { tipo: "Universal", vagas: 40, candidatos: 149, candidatosPorVaga: 3.73, notaMinima: 307.84 }
+            { tipo: "Universal", vagas: 40, candidatos: 149, notaMinima: 307.84 }
           ]
         },
         {
           ano: 2025,
-          turno: "tarde e noite",
-          salarioMedio: 9000,
           tipoCota: [
-            { tipo: "Universal", vagas: 44, candidatos: 264, candidatosPorVaga: 6.0, notaMinima: 322.059 }
+            { tipo: "Universal", vagas: 44, candidatos: 264, notaMinima: 322.059 }
           ]
         }
       ],
